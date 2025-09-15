@@ -5,8 +5,8 @@ export const StoreContext = createContext(null)
 
 export const StoreContextProvider = (props) => {
   const [cartItem, setCartItem] = useState({})
-  //const url ="https://zingato-nsjf.onrender.com" 
-   const url = "http://localhost:3000"
+  const url ="https://zingato-akc9.onrender.com" 
+   // const url = "http://localhost:3000"
 
   const [token, setToken] = useState("");
   const [food_list, setFood_list] = useState([]);
