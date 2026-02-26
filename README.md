@@ -118,3 +118,9 @@ This project is a personal portfolio piece. If you have suggestions or bug repor
 ## 📄 License
 
 This project is open-source. (Specify your license here, e.g., MIT, if applicable).
+
+<img width="1917" height="955" alt="Screenshot 2026-02-26 152408" src="https://github.com/user-attachments/assets/a13bcc6e-ca7b-4547-9ea2-6fefebb6c0a7" />
+<img width="1790" height="896" alt="Screenshot 2026-02-26 152446" src="https://github.com/user-attachments/assets/9dc6e7d6-3034-44b4-a43a-2ca6ef11ff1a" />
+<img width="1920" height="1080" alt="Screenshot (85)" src="https://github.com/user-attachments/assets/65529851-c043-4ab0-8afb-cc70f12018cf" />
+<img width="1920" height="1080" alt="Screenshot (86)" src="https://github.com/user-attachments/assets/d44572b2-51f3-40be-9d1d-dfa2c6b0ca86" />
+
